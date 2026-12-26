@@ -1,6 +1,7 @@
-<h3>Be aware the Wiki of this repo actually concerns the Nigiri-2 SVO prototype, I've only just uploaded it's own repo for that code so it's documentation was added here rather than nowhere while it was being worked on. It was intended as a progression rather than a rewrite initially. My apologies for any confusion. [Nigiri-2 can be found here](https://github.com/ninlilizi/Nigiri-2) </h3>
+<h3>Be aware the Wiki of this repo actually concerns the Nigiri-2 SVO prototype, I've only just uploaded it's own repo for that code so it's documentation was added here rather than nowhere while it was being worked on. It was intended as a progression rather than a rewrite initially. My apologies for any confusion.</h3>
+Nigiri-2 can be found here: https://github.com/ninlilizi/Nigiri-2
 
-<h1 align=center>Nigiri</h1>
+<h1 align=center>Nigiri-1</h1>
 An almost-dynamic voxel-based global illumination system for Unity.
 <p align="center" style="display: inline-block;">
   <img height="256px" width="597px" src="https://i.imgur.com/qZMa7px.jpg">
